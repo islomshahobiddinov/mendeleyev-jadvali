@@ -1,0 +1,6 @@
+# Robots.txt for Mendeleyev Periodic Table Web Application
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://mendeleyev-jadvali.netlify.app/sitemap.xml

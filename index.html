@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mendeleyev Davriy Jadvali | Interaktiv va Mukammal</title>
+    
+    <!-- Search Engine SEO -->
+    <meta name="description" content="Mendeleyev kimyoviy elementlar davriy jadvalining mukammal qisqa shakli (Short Form). Elementlarning xossalari, elektron qobiqlari, konfiguratsiyalari va qiziqarli ma'lumotlarini interaktiv tarzda o'rganing.">
+    <meta name="keywords" content="Mendeleyev jadvali, davriy jadval, kimyoviy elementlar, periodic table, vodorod, elektron konfiguratsiya, kimyo, interaktiv jadval, lantanoidlar, aktinoidlar, kimyoviy elementlar jadvali, Mendeleev table">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Mendeleyev Jadvali Dev">
+    <link rel="canonical" href="https://mendeleyev-jadvali.netlify.app/">
+
+    <!-- Favicon (Inline SVG Atom Icon) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚛️</text></svg>">
+
+    <!-- Open Graph / Facebook / Telegram Previews -->
+    <meta property="og:title" content="Mendeleyev Davriy Jadvali | Interaktiv va Mukammal">
+    <meta property="og:description" content="Kimyoviy elementlarning elektron qobiqlari, massalari, oksid va vodorod birikmalarini interaktiv tarzda ko'ring va o'rganing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mendeleyev-jadvali.netlify.app/">
+    <meta property="og:image" content="https://mendeleyev-jadvali.netlify.app/og-preview.png">
+
+    <!-- Twitter Previews -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mendeleyev Davriy Jadvali | Interaktiv va Mukammal">
+    <meta name="twitter:description" content="Kimyoviy elementlarning barcha xossalari va elektron konfiguratsiyasini ko'rsatuvchi interaktiv jadval.">
+    <meta name="twitter:image" content="https://mendeleyev-jadvali.netlify.app/og-preview.png">
+
+    <!-- Structured Data (JSON-LD Schema) for Google Search Rich Cards -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Mendeleyev Davriy Jadvali (Qisqa Shakli)",
+      "description": "Interaktiv Mendeleyev kimyoviy elementlar davriy jadvali. Elementlar xossalari, elektron qobiqlari, va tavsiflari uch tildagi interaktiv tizimda.",
+      "url": "https://mendeleyev-jadvali.netlify.app/",
+      "applicationCategory": "EducationalApplication",
+      "genre": "chemistry",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript and HTML5",
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="glowing-orb orb-1"></div>
+    <div class="glowing-orb orb-2"></div>
+
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-main">
+                <div class="brand">
+                    <h1 id="app-title">Mendeleyev Davriy Jadvali</h1>
+                    <p id="app-subtitle" class="subtitle">Interaktiv kimyoviy elementlar tizimi</p>
+                </div>
+
+                <!-- CONTROLS: Language & Search -->
+                <div class="header-controls">
+                    <!-- Search Bar -->
+                    <div class="search-box">
+                        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        <input type="text" id="search-input" placeholder="Element qidirish...">
+                        <button id="search-clear" class="clear-btn">&times;</button>
+                    </div>
+
+                    <!-- Language Switcher -->
+                    <div class="lang-switcher">
+                        <button class="lang-btn active" data-lang="uz">UZ</button>
+                        <button class="lang-btn" data-lang="ru">RU</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Legend & Filter -->
+            <div class="legend-container">
+                <span id="legend-text" class="legend-title">Elementlar guruhlari:</span>
+                <div class="legend-items">
+                    <div class="legend-item block-s" data-block="s">
+                        <span class="legend-color"></span>
+                        <span class="legend-label" id="label-s">s-elementlar</span>
+                    </div>
+                    <div class="legend-item block-p" data-block="p">
+                        <span class="legend-color"></span>
+                        <span class="legend-label" id="label-p">p-elementlar</span>
+                    </div>
+                    <div class="legend-item block-d" data-block="d">
+                        <span class="legend-color"></span>
+                        <span class="legend-label" id="label-d">d-elementlar</span>
+                    </div>
+                    <div class="legend-item block-f" data-block="f">
+                        <span class="legend-color"></span>
+                        <span class="legend-label" id="label-f">f-elementlar</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- MAIN LAYOUT -->
+        <main class="main-content">
+            <!-- PERIODIC TABLE WRAPPER -->
+            <div class="table-outer-wrapper">
+                <div class="table-scroll-container">
+                    <div class="periodic-grid" id="periodic-grid">
+                        <!-- Grid elements will be rendered dynamically by app.js -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- INSPECTOR PANEL (SIDEBAR) -->
+            <aside class="inspector-panel" id="inspector-panel">
+                <div class="inspector-header">
+                    <h3 id="inspector-title">Element Tafsiloti</h3>
+                    <button class="pin-badge" id="lock-badge" title="Elementni qulflash">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11V7a5 5 0 0 1 10 0v4"></path><rect x="3" y="11" width="18" height="11" rx="2"></rect></svg>
+                    </button>
+                </div>
+                
+                <div class="inspector-body" id="inspector-body">
+                    <!-- Default State -->
+                    <div class="inspector-placeholder" id="inspector-placeholder">
+                        <div class="placeholder-icon">⚛</div>
+                        <p id="inspector-prompt">Element haqida batafsil ma'lumot olish uchun kursorni uning ustiga olib boring.</p>
+                    </div>
+
+                    <!-- Active State (hidden by default) -->
+                    <div class="inspector-details hidden" id="inspector-details">
+                        <!-- Large Display Card -->
+                        <div class="element-card-large" id="large-card">
+                            <div class="large-card-top">
+                                <span class="large-number" id="detail-number">1</span>
+                                <span class="large-block" id="detail-block-badge">s</span>
+                            </div>
+                            <h2 class="large-symbol" id="detail-symbol">H</h2>
+                            <h3 class="large-name" id="detail-name">Vodorod</h3>
+                            <div class="large-weight" id="detail-weight">1.008</div>
+                        </div>
+
+                        <!-- Data Fields List -->
+                        <div class="details-list">
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-state">Holati</span>
+                                <span class="detail-value highlight-value" id="detail-state">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-group">Guruh</span>
+                                <span class="detail-value" id="detail-group">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-period">Davr</span>
+                                <span class="detail-value" id="detail-period">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-row">Qator</span>
+                                <span class="detail-value" id="detail-row-num">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-electronegativity">Elektromanfiylik</span>
+                                <span class="detail-value" id="detail-electronegativity">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-melting">Erish harorati</span>
+                                <span class="detail-value" id="detail-melting">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-boiling">Qaynash harorati</span>
+                                <span class="detail-value" id="detail-boiling">-</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label" id="lbl-density">Zichlik</span>
+                                <span class="detail-value" id="detail-density">-</span>
+                            </div>
+                        </div>
+
+                        <!-- Shell & Config Details -->
+                        <div class="config-section">
+                            <h4 id="lbl-config">Elektron konfiguratsiyasi</h4>
+                            <div class="config-formula" id="detail-config">-</div>
+                            <h4 id="lbl-shells" style="margin-top: 15px;">Energetik qobiqlar</h4>
+                            <div class="shells-display" id="detail-shells">
+                                <!-- Render energy levels visually -->
+                            </div>
+                        </div>
+
+                        <!-- Description/Facts -->
+                        <div class="desc-section">
+                            <p class="element-description" id="detail-desc"></p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- DRAWER FOR LANTHANIDES & ACTINIDES -->
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="drawer" id="series-drawer">
+        <div class="drawer-header">
+            <h3 id="drawer-title">Lantanoidlar (57-71)</h3>
+            <button class="close-btn" id="drawer-close">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+        <div class="drawer-body">
+            <div class="series-elements-grid" id="series-elements-grid">
+                <!-- Lanthanides/Actinides elements rendered here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
